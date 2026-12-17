@@ -48,8 +48,12 @@ public class IntakeIOTalonFX implements IntakeIO {
 
     @Override
     public void updateInputs(IntakeIOInputs inputs) {
-        inputs.intakeVelocityRPS = intakeVelocity.getValueAsDouble();
-        inputs.intakeCurrentAmps = intakeCurrent.getValueAsDouble();
+        inputs.motorRPS = intakeVelocity.
+        
+        
+        
+        getValueAsDouble();
+        inputs.motorCurrentAmps = intakeCurrent.getValueAsDouble();
     }
 
     // Set the speed of the intake motor
@@ -95,10 +99,5 @@ public class IntakeIOTalonFX implements IntakeIO {
         deployConfig.Slot0.kD = 0.0;
 
         return deployConfig;
-    }
-
-    @Override
-    public void setDeployServo(double position) {
-        deployServo.set(position);
     }
 }
